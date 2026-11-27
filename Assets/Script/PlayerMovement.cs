@@ -3,6 +3,40 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovements : MonoBehaviour
 {
+    // private float speed;
+    // Vector3 velocity;
+    // Animator animator;
+    
+
+    // void Start(){
+    //     animator = GetComponent<Animator>();
+    //     velocity = Vector3.zero;
+    // }
+
+    // void Update(){
+    //     velocity = Vector3.zero;
+    //     if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed)
+    //     {
+    //         velocity += Vector3.up * speed;
+    //     }
+    //     if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed)
+    //     {
+    //         velocity += Vector3.down * speed;
+    //     }
+    //     if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+    //     {
+    //         velocity += Vector3.left * speed;
+    //     }
+    //     if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+    //     {
+    //         velocity += Vector3.right * speed;
+    //     }
+    //     velocity = velocity.normalized;
+    // }
+
+
+
+
     public float speed = 8f;
 
     private Rigidbody2D rb;
