@@ -3,7 +3,7 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovements : MonoBehaviour
 {
-    public float speed = 5f;
+    public float speed = 8f;
 
     private Rigidbody2D rb;
     private Animator anim;
